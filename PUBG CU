@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUBG Mobile Fans</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #1c1c1c; color: #fff; margin: 0; padding: 0; }
+        header { background-color: #ff4d4d; padding: 20px; text-align: center; }
+        nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        main { padding: 20px; }
+        .news { background-color: #333; padding: 15px; margin-bottom: 10px; border-radius: 8px; }
+        footer { background-color: #222; text-align: center; padding: 15px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PUBG Mobile Fans</h1>
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#news">اخبار</a>
+        <a href="#gallery">گالری</a>
+    </nav>
+</header>
+
+<main>
+    <section id="news">
+        <h2>اخبار اخیر</h2>
+        <div class="news">
+            <h3>آپدیت جدید PUBG Mobile</h3>
+            <p>اطلاعاتی درباره آخرین آپدیت بازی...</p>
+        </div>
+        <div class="news">
+            <h3>رویداد ویژه این ماه</h3>
+            <p>جزئیات رویداد و جوایز...</p>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>گالری تصاویر</h2>
+        <img src="https://via.placeholder.com/300x200" alt="PUBG Image 1" style="margin:10px;">
+        <img src="https://via.placeholder.com/300x200" alt="PUBG Image 2" style="margin:10px;">
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 PUBG Mobile Fans. همه حقوق محفوظ است.</p>
+</footer>
+
+</body>
+</html>
